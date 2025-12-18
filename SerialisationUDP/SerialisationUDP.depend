@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1745808318 source:c:\users\hp\desktop\exam_reseau\udp\serialisationudp\serialisation.c
+	"serialisation.h"
+	<stdio.h>
+
+1745805587 c:\users\hp\desktop\exam_reseau\udp\serialisationudp\serialisation.h
+	<stdint.h>
+
+1745808347 source:c:\users\hp\desktop\exam_reseau\udp\serialisationudp\main.c
+	<stdio.h>
+	"serialisation.h"
+

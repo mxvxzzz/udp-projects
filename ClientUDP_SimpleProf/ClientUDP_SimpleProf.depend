@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1745804511 source:c:\users\hp\desktop\exam_reseau\udp\clientudp_simpleprof\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<winsock2.h>
+	<inttypes.h>
+
